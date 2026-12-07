@@ -4598,8 +4598,8 @@ const BOOST_MIN = 30, AD_GEMS = 10;
    Identifiants de TEST Google ci-dessous : à remplacer par les vôtres (compte AdMob) avant la publication.
    L'identifiant d'application (« ~ ») doit aussi être reporté dans outils/patch_ios.py. */
 const ADMOB = {
-  test: true,
-  ios:     {reward:"ca-app-pub-3940256099942544/1712485313"},
+  test: true,   // ⚠️ true = pubs de test Google (TestFlight). Passer à false juste avant la publication sur l'App Store.
+  ios:     {reward:"ca-app-pub-4784277228639233/2746998433"},   // bloc « recompense » (AdMob, iOS)
   android: {reward:"ca-app-pub-3940256099942544/5224354917"},
 };
 const Ads = {
